@@ -7,7 +7,7 @@ I'm a developer from India who loves building games, experimenting with gameplay
 
 I'm currently focused on improving my game development skills with **Godot Engine**, learning more about game logic and mathematics, and collaborating on projects with other developers.
 
-## 🛠️ Languages & Tools
+## Languages & Tools
 
 
 
