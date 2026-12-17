@@ -1,5 +1,5 @@
 ![Coding Animation](_.gif)
-# Hey, I'm a Game Developer in Progress! 🎮
+# Hey, I'm a Game Developer in Progress! 
 
 ### C++ Developer • Godot Game Developer • Python Learner
 
