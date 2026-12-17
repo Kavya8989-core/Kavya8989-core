@@ -12,7 +12,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 
 
 <details>
-  <summary>⚙️ C++ — Programming & Problem-Solving</summary>
+  <summary> C++ — Programming & Problem-Solving</summary>
 
   - Learning programming fundamentals
   - Practicing logic and algorithms
