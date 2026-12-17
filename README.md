@@ -21,7 +21,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 </details>
 
 <details>
-  <summary>🎮 GDScript — Godot Game Development</summary>
+  <summary>GDScript — Godot Game Development</summary>
 
   - Implementing gameplay mechanics
   - Building NPC and traffic systems
