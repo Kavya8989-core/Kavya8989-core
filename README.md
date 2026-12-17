@@ -30,7 +30,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 </details>
 
 <details>
-  <summary>🐍 Python — Programming & AI/ML</summary>
+  <summary> Python — Programming & AI/ML</summary>
 
   - Scripting and automation
   - Exploring data analysis
