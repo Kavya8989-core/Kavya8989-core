@@ -65,7 +65,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 - 🧠 Learning game logic, algorithms, and game mathematics
 - 🚦 Building interactive systems like traffic management, NPC movement, and AI
 - 🤝 Participating in game jams, hackathons, and collaborative projects
-- 🚀 Experimenting with new ideas and improving through every project
+-  Experimenting with new ideas and improving through every project
 
 ## 🌱 Currently Learning
 
