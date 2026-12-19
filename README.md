@@ -48,7 +48,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 </details>
 
 <details>
-  <summary>🌐 Git & GitHub — Collaboration</summary>
+  <summary> Git & GitHub — Collaboration</summary>
 
   - Version control
   - Branching and merging
