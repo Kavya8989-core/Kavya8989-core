@@ -39,7 +39,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 </details>
 
 <details>
-  <summary>🕹️ Godot Engine — 2D Game Development</summary>
+  <summary> Godot Engine — 2D Game Development</summary>
 
   - Developing 2D games
   - Designing gameplay systems
