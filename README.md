@@ -75,7 +75,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 - Data structures, algorithms, and problem-solving
 - Building projects with other developers
 
-## 📂 Explore My Work
+##  Explore My Work
 
 Check out my repositories to see the games I'm developing, experiments I'm working on, and things I'm learning along the way.
 
