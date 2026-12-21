@@ -67,7 +67,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 - 🤝 Participating in game jams, hackathons, and collaborative projects
 -  Experimenting with new ideas and improving through every project
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 - Advanced gameplay systems in Godot
 - Better game architecture and optimization
