@@ -58,7 +58,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 
 
 
-## 🎮 What I Love Working On
+##  What I Love Working On
 
 -  Developing 2D games and gameplay mechanics
 - Exploring pixel art, tilesets, and game environments
