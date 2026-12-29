@@ -79,7 +79,7 @@ I'm currently focused on improving my game development skills with **Godot Engin
 
 Check out my repositories to see the games I'm developing, experiments I'm working on, and things I'm learning along the way.
 
-## 🤝 Let's Connect & Collaborate!
+##  Let's Connect & Collaborate!
 
 I'm always interested in meeting fellow game developer, pixel artists, programmers, and creative people who enjoy building things together.
 
